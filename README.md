@@ -65,3 +65,9 @@ USART2 выводит смену режима, значения при наст�
 - [main.c](main.c) — режимы работы, обработка кнопок, настройки и управление выходами.
 - [board.c](board.c) — GPIO, ADC1, DHT11, USART2 и таймеры TIM2 и TIM5.
 - [board.h](board.h) — типы данных и объявления функций аппаратного уровня.
+
+## Схемы проекта
+
+- [block-diagrams.png](block-diagrams.png) — блок-схемы алгоритмов программы.
+- [principle diagram.png](principle%20diagram.png) — принципиальная схема.
+- [data flow diagram.png](data%20flow%20diagram.png) — диаграмма потоков данных.
